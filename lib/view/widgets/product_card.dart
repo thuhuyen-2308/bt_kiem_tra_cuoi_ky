@@ -34,7 +34,7 @@ class ProductCard extends StatelessWidget {
                 borderRadius: const BorderRadius.vertical(top: Radius.circular(15)),
                 child: Hero(
                   tag: 'product-${product.id}',
-                  child: Image.network( // Sửa thành .network
+                  child: Image.network( 
                     product.imageUrl, 
                     fit: BoxFit.cover, 
                     width: double.infinity,
