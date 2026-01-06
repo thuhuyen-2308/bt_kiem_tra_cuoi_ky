@@ -28,7 +28,7 @@ class MyApp extends StatelessWidget {
         '/register_form': (context) => const RegisterScreen(),
         '/home': (context) => const HomeScreen(), 
       },
-      //home: const HomeScreen(), 
+      //home: const HomeScreen(),            
     );
   }
 }
