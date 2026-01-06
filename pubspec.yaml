@@ -1,0 +1,33 @@
+name: btktracuoiki
+description: "Dự án Web bán cây cảnh và vật tư - Herbal Garden"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  
+  # Thư viện kết nối
+  http: ^1.2.0
+  dio: ^5.9.0 
+
+  # Thư viện mở link (Phải thụt lề đúng 2 dấu cách so với dependencies)
+  url_launcher: ^6.3.0
+
+  # Thư viện định dạng tiền tệ
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
